@@ -5,7 +5,6 @@ import java.util.List;
 
 @Entity
 public class Carrito {
-
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private int idCarrito;
@@ -20,16 +19,12 @@ public class Carrito {
 
     public int getIdCarrito() { return idCarrito; }
     public void setIdCarrito(int idCarrito) { this.idCarrito = idCarrito; }
-
     public int getIdUsuario() { return idUsuario; }
     public void setIdUsuario(int idUsuario) { this.idUsuario = idUsuario; }
-
     public String getCorreo() { return correo; }
     public void setCorreo(String correo) { this.correo = correo; }
-
     public double getTotalPrecio() { return totalPrecio; }
     public void setTotalPrecio(double totalPrecio) { this.totalPrecio = totalPrecio; }
-
     public List<LineaCarrito> getLineas() { return lineas; }
     public void setLineas(List<LineaCarrito> lineas) { this.lineas = lineas; }
 }
