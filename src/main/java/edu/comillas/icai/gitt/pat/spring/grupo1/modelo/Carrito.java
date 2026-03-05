@@ -7,6 +7,8 @@ public class Carrito {
     private int unidades;
     private double precioFinal;
 
+    public Carrito() {}
+
     public Carrito(int idCarrito, int idArticulo, int unidades, String descripcion, double precioFinal) {
         this.idCarrito = idCarrito;
         this.idArticulo = idArticulo;
@@ -15,45 +17,18 @@ public class Carrito {
         this.precioFinal = precioFinal;
     }
 
-    public int getIdCarrito() {
-        return idCarrito;
-    }
+    public int getIdCarrito() { return idCarrito; }
+    public void setIdCarrito(int idCarrito) { this.idCarrito = idCarrito; }
 
-    public void setIdCarrito(int idCarrito) {
-        this.idCarrito = idCarrito;
-    }
+    public int getIdArticulo() { return idArticulo; }
+    public void setIdArticulo(int idArticulo) { this.idArticulo = idArticulo; }
 
-    public int getIdArticulo() {
-        return idArticulo;
-    }
+    public String getDescripcion() { return descripcion; }
+    public void setDescripcion(String descripcion) { this.descripcion = descripcion; }
 
-    public void setIdArticulo(int idArticulo) {
-        this.idArticulo = idArticulo;
-    }
+    public int getUnidades() { return unidades; }
+    public void setUnidades(int unidades) { this.unidades = unidades; }
 
-    public String getDescripcion() {
-        return descripcion;
-    }
-
-    public void setDescripcion(String descripcion) {
-        this.descripcion = descripcion;
-    }
-
-    public int getUnidades() {
-        return unidades;
-    }
-
-    public void setUnidades(int unidades) {
-        this.unidades = unidades;
-    }
-
-    public double getPrecioFinal() {
-        return precioFinal;
-    }
-
-    public void setPrecioFinal(double precioFinal) {
-        this.precioFinal = precioFinal;
-    }
-
-
+    public double getPrecioFinal() { return precioFinal; }
+    public void setPrecioFinal(double precioFinal) { this.precioFinal = precioFinal; }
 }
