@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto - TiendaPAT</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>TiendaPAT</h1>
+    <nav>
+        <a href="index.html">Inicio</a>
+        <a href="productos.html">Productos</a>
+        <a href="carrito.html">Carrito</a>
+        <a href="contacto.html">Contacto</a>
+    </nav>
+</header>
+
+<main>
+    <h2>Contacta con Nosotros</h2>
+    <p>¿Tienes alguna duda o problema con tu pedido? Rellena el formulario y te responderemos lo antes posible.</p>
+
+    <div id="mensaje-exito" style="display:none; color:green; font-weight:bold;">
+        ✅ Mensaje enviado correctamente. ¡Gracias por contactarnos!
+    </div>
+
+    <form id="formulario-contacto">
+        <label for="nombre">Nombre completo:</label>
+        <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required>
+
+        <label for="email">Correo electrónico:</label>
+        <input type="email" id="email" name="email" placeholder="tu@email.com" required>
+
+        <label for="asunto">Asunto:</label>
+        <select id="asunto" name="asunto">
+            <option value="pedido">Problema con un pedido</option>
+            <option value="devolucion">Devolución</option>
+            <option value="producto">Consulta sobre un producto</option>
+            <option value="otro">Otro</option>
+        </select>
+
+        <label for="mensaje">Mensaje:</label>
+        <textarea id="mensaje" name="mensaje" rows="5" placeholder="Escribe tu mensaje aquí..." required></textarea>
+
+        <label>
+            <input type="checkbox" name="newsletter"> Quiero recibir ofertas y novedades por email
+        </label>
+
+        <button type="submit">Enviar mensaje</button>
+    </form>
+
+    <h2>Información de Contacto</h2>
+    <table>
+        <tr>
+            <th>Método</th>
+            <th>Detalle</th>
+        </tr>
+        <tr>
+            <td>Email</td>
+            <td>quieroaprobarporfavor@atilanomuchasgracias.com</td>
+        </tr>
+        <tr>
+            <td>Teléfono</td>
+            <td>+34 91 123 45 67</td>
+        </tr>
+        <tr>
+            <td>Horario</td>
+            <td>Siempre disponible</td>
+        </tr>
+    </table>
+</main>
+
+<footer>
+    <p>&copy; 2026 La mejor tienda que vas a encontrar - Práctica 4 PAT - Diego de los Santos</p>
+</footer>
+
+<script src="js/contacto.js"></script>
+
+</body>
+</html>

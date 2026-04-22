@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Productos - TiendaPAT</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>TiendaPAT</h1>
+    <nav>
+        <a href="index.html">Inicio</a>
+        <a href="productos.html">Productos</a>
+        <a href="carrito.html">Carrito</a>
+        <a href="contacto.html">Contacto</a>
+    </nav>
+</header>
+
+<main>
+    <h2>Catálogo de Productos</h2>
+    <p>Estos son los productos disponibles en nuestra tienda. Consulta precios y características en la tabla inferior.</p>
+
+    <div id="mensaje"></div>
+
+    <div class="productos-grid">
+        <div class="producto-card">
+            <img src="img/portatil.jpg" alt="Portátil">
+            <h3>Portátil ProMax</h3>
+            <p>Portátil de alto rendimiento con 16GB RAM y 512GB SSD.</p>
+            <p class="precio">899,99 €</p>
+            <button onclick="añadirAlCarrito('Portátil ProMax', 899.99)">Añadir al carrito</button>
+        </div>
+
+        <div class="producto-card">
+            <img src="img/auriculares.jpg" alt="Auriculares">
+            <h3>Auriculares BT500</h3>
+            <p>Auriculares inalámbricos con cancelación de ruido activa.</p>
+            <p class="precio">149,99 €</p>
+            <button onclick="añadirAlCarrito('Auriculares BT500', 149.99)">Añadir al carrito</button>
+        </div>
+
+        <div class="producto-card">
+            <img src="img/5raspado.jpg" alt="Un 5 Raspado">
+            <h3>Un 5 Raspado</h3>
+            <p>El producto más valioso de la tienda. No tiene precio... bueno sí, 1 céntimo.</p>
+            <p class="precio">0,01 €</p>
+            <button onclick="añadirAlCarrito('Un 5 Raspado', 0.01)">Añadir al carrito</button>
+        </div>
+    </div>
+
+    <h2>Tabla de Especificaciones</h2>
+    <table>
+        <tr>
+            <th>Producto</th>
+            <th>Categoría</th>
+            <th>Precio</th>
+            <th>Stock</th>
+        </tr>
+        <tr>
+            <td>Portátil ProMax</td>
+            <td>Ordenadores</td>
+            <td>899,99 €</td>
+            <td>12 unidades</td>
+        </tr>
+        <tr>
+            <td>Auriculares BT500</td>
+            <td>Audio</td>
+            <td>149,99 €</td>
+            <td>45 unidades</td>
+        </tr>
+        <tr>
+            <td>Un 5 Raspado</td>
+            <td>Supervivencia Académica</td>
+            <td>0,01 €</td>
+            <td>1 unidad (edición limitada)</td>
+        </tr>
+    </table>
+</main>
+
+<footer>
+    <p>&copy; 2026 La mejor tienda que vas a encontrar - Práctica 4 PAT - Diego de los Santos</p>
+</footer>
+
+<script src="js/productos.js"></script>
+
+</body>
+</html>

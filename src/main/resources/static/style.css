@@ -1,0 +1,204 @@
+/* ===== RESET BÁSICO ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ===== CUERPO ===== */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #eef4fb;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* ===== HEADER ===== */
+header {
+    background-color: #3a86c9;
+    color: white;
+    padding: 20px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h1 {
+    font-size: 1.8em;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 1.1em;
+    padding: 8px 16px;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+}
+
+nav a:hover {
+    background-color: #2e6da4;
+}
+
+/* ===== MAIN ===== */
+main {
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+/* ===== TÍTULOS ===== */
+h2 {
+    color: #2a6496;
+    margin-top: 30px;
+    margin-bottom: 15px;
+    font-size: 1.5em;
+}
+
+/* ===== PÁRRAFOS ===== */
+p {
+    margin-bottom: 15px;
+    font-size: 1.05em;
+}
+
+/* ===== HERO (página inicio) ===== */
+.hero {
+    background-color: #3a86c9;
+    color: white;
+    padding: 40px;
+    border-radius: 10px;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.hero h2 {
+    color: white;
+    font-size: 2em;
+    margin-bottom: 15px;
+}
+
+/* ===== TABLAS ===== */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 30px;
+    background-color: white;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+th, td {
+    padding: 12px 16px;
+    text-align: left;
+}
+
+th {
+    background-color: #3a86c9;
+    color: white;
+}
+
+tr:nth-child(even) {
+    background-color: #f0f6ff;
+}
+
+/* ===== PRODUCTOS GRID ===== */
+.productos-grid {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-bottom: 30px;
+}
+
+.producto-card {
+    background-color: white;
+    border-radius: 10px;
+    padding: 20px;
+    flex: 1;
+    min-width: 220px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+.producto-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 10px;
+}
+
+.producto-card h3 {
+    margin-bottom: 8px;
+    color: #2a6496;
+}
+
+.precio {
+    color: #e94560;
+    font-weight: bold;
+    font-size: 1.2em;
+}
+
+/* ===== FORMULARIO ===== */
+form {
+    background-color: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    margin-bottom: 30px;
+}
+
+label {
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+input[type="text"],
+input[type="email"],
+select,
+textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 1em;
+}
+
+input[type="checkbox"] {
+    margin-right: 8px;
+}
+
+button {
+    margin-top: 20px;
+    padding: 12px 30px;
+    background-color: #3a86c9;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 1.1em;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+button:hover {
+    background-color: #2e6da4;
+}
+
+/* ===== MULTIMEDIA ===== */
+video, audio {
+    display: block;
+    margin: 15px 0;
+    border-radius: 8px;
+}
+
+/* ===== FOOTER ===== */
+footer {
+    background-color: #3a86c9;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}

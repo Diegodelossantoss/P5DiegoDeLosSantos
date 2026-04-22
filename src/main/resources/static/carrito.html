@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carrito - TiendaPAT</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>TiendaPAT</h1>
+    <nav>
+        <a href="index.html">Inicio</a>
+        <a href="productos.html">Productos</a>
+        <a href="carrito.html">Carrito</a>
+        <a href="contacto.html">Contacto</a>
+    </nav>
+</header>
+
+<main>
+    <h2>Tu Carrito de Compra</h2>
+    <p>Aquí puedes ver los productos que has añadido a tu carrito.</p>
+
+    <table>
+        <tr>
+            <th>Producto</th>
+            <th>Cantidad</th>
+            <th>Precio Unitario</th>
+            <th>Subtotal</th>
+            <th>Acción</th>
+        </tr>
+        <tbody id="lineas-carrito">
+        <tr><td colspan="5">Cargando...</td></tr>
+        </tbody>
+        <tr>
+            <td colspan="4"><strong>Total</strong></td>
+            <td><strong id="total-carrito">0,00 €</strong></td>
+        </tr>
+    </table>
+</main>
+
+<footer>
+    <p>&copy; 2026 La mejor tienda que vas a encontrar - Práctica 4 PAT - Diego de los Santos</p>
+</footer>
+
+<script src="js/carrito.js"></script>
+
+</body>
+</html>
